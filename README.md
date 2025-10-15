@@ -70,3 +70,4 @@ Pull Requests willkommen!
 Wenn du ein weiteres Projekt kennst, das hierhin passt, kannst du gerne ein Issue öffnen oder direkt einen PR stellen. 
 
 ---
+created with ai
